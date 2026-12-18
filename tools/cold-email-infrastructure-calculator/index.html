@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Cold Email Infrastructure Calculator: Inboxes &amp; Domains Needed (2026)</title><meta name="description" content="Free calculator: how many inboxes and domains do you need for cold email? Enter prospects per day — or work backwards from meetings — and get inboxes, domains, warmup timeline, and monthly cost."><meta name="robots" content="index,follow"><meta name="theme-color" content="#4f46e5"><link rel="canonical" href="https://saas-review-hub.vercel.app/tools/cold-email-infrastructure-calculator/"><link rel="stylesheet" href="/assets/hub.css"><meta property="og:type" content="article"><meta property="og:title" content="Cold Email Infrastructure Calculator: How Many Inboxes &amp; Domains Do You Need?"><meta property="og:description" content="Prospects per day in, inboxes/domains/warmup/cost out. Reverse mode: meetings wanted → prospects and infrastructure needed."><meta property="og:url" content="https://saas-review-hub.vercel.app/tools/cold-email-infrastructure-calculator/"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Cold Email Infrastructure Calculator","url":"https://saas-review-hub.vercel.app/tools/cold-email-infrastructure-calculator/","applicationCategory":"BusinessApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Calculate cold email inboxes, domains, warmup timeline, and monthly infrastructure cost from prospects per day or meetings wanted."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SaaS Review Hub","item":"https://saas-review-hub.vercel.app/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://saas-review-hub.vercel.app/tools/cold-email-subject-line-tester/"},{"@type":"ListItem","position":3,"name":"Cold Email Infrastructure Calculator","item":"https://saas-review-hub.vercel.app/tools/cold-email-infrastructure-calculator/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many emails should one cold email inbox send per day?","acceptedAnswer":{"@type":"Answer","text":"A conservative starting range is 20-30 cold sends per inbox per day after warmup, including follow-ups. Higher volume per inbox raises spam-folder and suspension risk; more inboxes at lower volume is the safer pattern."}},{"@type":"Question","name":"How many inboxes per domain for cold email?","acceptedAnswer":{"@type":"Answer","text":"Two to three inboxes per secondary domain is the common setup. Never send cold email from your main company domain."}},{"@type":"Question","name":"How long does cold email warmup take?","acceptedAnswer":{"@type":"Answer","text":"Plan on 2-3 weeks of gradual warmup before full volume, ramping sends slowly. Launching at full volume on day one is the fastest way to burn new domains."}}]}</script>
+</head>
+<body><header><div class="container"><div class="topbar"><a class="brand" href="/"><span class="brandmark" aria-hidden="true">SR</span><span>SaaS Review Hub<small>BUY BETTER. BUILD SMARTER.</small></span></a><nav class="nav" aria-label="Main navigation"><a href="/">Review</a><a href="/prospi-pricing/">Pricing</a><a href="/best-cold-email-software/">Comparisons</a><a href="/how-to-use-prospi/">How-to guide</a></nav><a class="button " href="https://prospi.ai?via=Greg" target="_blank" rel="sponsored noopener noreferrer">Start for Free <span aria-hidden="true">↗</span></a></div></div></header>
+<div class="container"><section class="hero"><p class="breadcrumbs"><a href="/">SaaS Review Hub</a> / Tools / Infrastructure calculator</p><p class="eyebrow">Free tool</p><h1>Cold Email Infrastructure Calculator: How Many Inboxes &amp; Domains Do You Need?</h1><p class="lede">Enter your send target — or work backwards from meetings you want — and get inboxes, domains, a warmup timeline, and monthly infrastructure cost. Every assumption is shown and adjustable.</p><div class="meta"><span>SaaS Review Hub Editorial</span><span class="dot">•</span><span>Updated <time datetime="2026-12-17">December 17, 2026</time></span></div></section>
+<p class="disclosure"><strong>Affiliate disclosure:</strong> We may earn a commission if you sign up through our Prospi, Smartlead, or Snov.io links, at no extra cost to you. We earn whichever you pick, so the math below stays neutral.</p>
+<main class="content-grid" id="content"><article>
+<h2>1. Your target</h2>
+<p><label><input type="radio" name="mode" value="forward" checked> I know my volume: new prospects per day</label><br>
+<label><input type="radio" name="mode" value="reverse"> Reverse: I know the meetings I want per month</label></p>
+<div id="forward">
+<p><label>New prospects contacted per day<br><input id="prospects" type="number" value="200" min="1" step="10"></label></p>
+</div>
+<div id="reverse" hidden>
+<p><label>Meetings wanted per month<br><input id="meetings" type="number" value="10" min="1" step="1"></label></p>
+<p><label>Reply rate, % of prospects<br><input id="replyrate" type="number" value="3" min="0.1" step="0.5"></label></p>
+<p><label>Positive replies, % of replies<br><input id="posrate" type="number" value="30" min="1" step="5"></label></p>
+<p><label>Positive replies that book a meeting, %<br><input id="bookrate" type="number" value="50" min="1" step="5"></label></p>
+</div>
+<h2>2. Sending assumptions</h2>
+<p><label>Emails per prospect (sequence length incl. follow-ups)<br><input id="seq" type="number" value="3" min="1" step="1"></label></p>
+<p><label>Sending days per month<br><input id="days" type="number" value="22" min="1" max="31" step="1"></label></p>
+<p><label>Max sends per inbox per day (after warmup)<br><input id="perinbox" type="number" value="25" min="5" max="100" step="5"></label></p>
+<p><label>Inboxes per domain<br><input id="perdomain" type="number" value="3" min="1" max="5" step="1"></label></p>
+<p><label>Mailbox cost each, $/mo<br><input id="boxcost" type="number" value="4.50" min="0" step="0.50"></label></p>
+<p><label>Domain cost each, $/year<br><input id="domcost" type="number" value="14" min="0" step="1"></label></p>
+<div class="callout"><h2>Your infrastructure</h2><p id="out">Calculating…</p>
+<p><button type="button" onclick="window.print()">Print / save this plan</button></p></div>
+<h2>How the math works</h2>
+<ul>
+<li><strong>Sends per day</strong> = new prospects/day × sequence length, spread evenly. In practice follow-ups bunch up in weeks 2–3, so keep spare capacity.</li>
+<li><strong>Inboxes</strong> = sends/day ÷ sends per inbox per day, rounded up. 20–30/day per inbox is the conservative post-warmup range; pushing 50+ per inbox trades domain health for fewer mailboxes.</li>
+<li><strong>Domains</strong> = inboxes ÷ inboxes per domain, rounded up. Use secondary domains only — never your main company domain.</li>
+<li><strong>Warmup timeline</strong> assumes new domains/inboxes: roughly 2 weeks of warmup-only, then a 1–2 week ramp to full volume. Dates below are estimates from today, not guarantees.</li>
+<li><strong>Reverse mode</strong> divides meetings by your reply × positive × booking rates to get prospects needed. Those rates vary wildly by offer and list quality — treat the result as a planning range, and sanity-check with the forward mode.</li>
+<li>Software (sender, leads, verification) is not included above — see our <a href="/cold-email-software-total-cost/">total cost calculator</a> for Smartlead vs Prospi stack pricing.</li>
+</ul>
+<h2>Where to buy the pieces</h2>
+<p>Once you know your inbox count, you need a sender plus leads. <a href="https://smartlead.ai/?via=greg-smith" target="_blank" rel="sponsored noopener noreferrer">Smartlead</a> is the lower-cost sending platform if you bring your own leads and mailboxes. <a href="https://prospi.ai?via=Greg" target="_blank" rel="sponsored noopener noreferrer">Prospi</a> bundles leads, verification, warmup, and sending — with in-app mailboxes — if you'd rather not assemble the stack. Need lead data on its own? <a href="https://snov.io?fp_ref=greg-8d1516" target="_blank" rel="sponsored noopener noreferrer">Snov.io</a> covers finding and verifying contacts. Full breakdown: <a href="/prospi-vs-smartlead/">Prospi vs Smartlead</a> and <a href="/smartlead-pricing/">Smartlead pricing</a>.</p>
+<p><a class="button " href="https://prospi.ai?via=Greg" target="_blank" rel="sponsored noopener noreferrer">Try Prospi ↗</a> <a class="button " href="https://smartlead.ai/?via=greg-smith" target="_blank" rel="sponsored noopener noreferrer">Try Smartlead ↗</a> <a class="button " href="https://snov.io?fp_ref=greg-8d1516" target="_blank" rel="sponsored noopener noreferrer">Try Snov.io ↗</a></p>
+<h2>Setup checklist (the short version)</h2>
+<ol>
+<li>Buy secondary domains close to your brand; set up SPF, DKIM, and DMARC on every one.</li>
+<li>Create 2–3 inboxes per domain; add a real name, photo, and signature.</li>
+<li>Warm up 2–3 weeks, ramping gradually — no cold sends at full volume on day one.</li>
+<li>Verify every list before sending; keep bounce rate under 2%.</li>
+<li>Cap each inbox at your chosen daily limit, follow-ups included; rotate inboxes across campaigns.</li>
+<li>Watch reply quality, not just volume; retire domains that land in spam and replace them.</li>
+</ol>
+<p>More free tools: <a href="/tools/cold-email-subject-line-tester/">cold email subject line tester</a> · <a href="/cold-email-software-total-cost/">total cost calculator</a> · <a href="/best-cold-email-software/">best cold email software</a> · <a href="/best-ai-sdr-tools/">best AI SDR tools</a></p>
+<script>
+function money(n){return '$'+n.toFixed(2).replace(/\.00$/,'')}
+function num(id){return +document.getElementById(id).value||0}
+function fmtDate(d){return d.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})}
+function calc(){
+ var mode=document.querySelector('input[name=mode]:checked').value;
+ document.getElementById('forward').hidden = mode!=='forward';
+ document.getElementById('reverse').hidden = mode!=='reverse';
+ var seq=Math.max(1,num('seq')), days=Math.max(1,num('days')),
+ perinbox=Math.max(1,num('perinbox')), perdomain=Math.max(1,num('perdomain')),
+ boxcost=num('boxcost'), domcost=num('domcost');
+ var prospectsDay, prospectsMo, extra='';
+ if(mode==='forward'){
+   prospectsDay=Math.max(0,num('prospects'));
+   prospectsMo=prospectsDay*days;
+ } else {
+   var rate=(num('replyrate')/100)*(num('posrate')/100)*(num('bookrate')/100);
+   prospectsMo = rate>0 ? num('meetings')/rate : 0;
+   prospectsDay = prospectsMo/days;
+   extra='<br>That means about <strong>'+Math.ceil(prospectsMo).toLocaleString()+' prospects/month</strong> ('+Math.ceil(prospectsDay).toLocaleString()+'/day) at your assumed rates.';
+ }
+ var sendsDay=prospectsDay*seq, sendsMo=sendsDay*days;
+ var inboxes=Math.max(1,Math.ceil(sendsDay/perinbox));
+ var domains=Math.max(1,Math.ceil(inboxes/perdomain));
+ var capacity=inboxes*perinbox;
+ var boxTotal=inboxes*boxcost, domMonthly=domains*domcost/12, total=boxTotal+domMonthly;
+ var today=new Date(), light=new Date(today), full=new Date(today);
+ light.setDate(light.getDate()+14); full.setDate(full.getDate()+28);
+ document.getElementById('out').innerHTML =
+  'Sends: <strong>'+Math.round(sendsDay).toLocaleString()+'/day</strong> ('+Math.round(sendsMo).toLocaleString()+'/month incl. follow-ups)'+extra+
+  '<br>Inboxes needed: <strong>'+inboxes.toLocaleString()+'</strong> at '+perinbox+' sends/day each (capacity '+capacity.toLocaleString()+'/day)'+
+  '<br>Domains needed: <strong>'+domains.toLocaleString()+'</strong> at '+perdomain+' inboxes each'+
+  '<br>Infrastructure cost: <strong>'+money(total)+'/month</strong> ('+money(boxTotal)+' mailboxes + '+money(domMonthly)+' domains amortized; software and leads extra)'+
+  '<br>Warmup: start today, light sending around <strong>'+fmtDate(light)+'</strong>, full volume around <strong>'+fmtDate(full)+'</strong> if ramp goes cleanly.';
+}
+document.querySelectorAll('input').forEach(function(el){el.addEventListener('input',calc);el.addEventListener('change',calc)});
+calc();
+</script>
+</article></main></div></body></html>

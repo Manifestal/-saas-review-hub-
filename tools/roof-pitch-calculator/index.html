@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roof Pitch Calculator: Rise, Run, Angle, Rafter &amp; Squares (2026)</title>
+<meta name="description" content="Free roof pitch calculator. Enter rise and run — or building width and ridge height — to get pitch (x/12), angle in degrees, rafter length, roof area and squares.">
+<meta name="robots" content="index,follow"><link rel="canonical" href="https://saas-review-hub.vercel.app/tools/roof-pitch-calculator/">
+<link rel="stylesheet" href="/assets/hub.css">
+<meta property="og:type" content="article"><meta property="og:title" content="Roof Pitch Calculator — Rise, Run, Angle, Rafter Length & Squares">
+<meta property="og:description" content="Enter rise and run to get pitch, angle, rafter length, roof area and squares. Free, no signup.">
+<meta property="og:url" content="https://saas-review-hub.vercel.app/tools/roof-pitch-calculator/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Roof Pitch Calculator","url":"https://saas-review-hub.vercel.app/tools/roof-pitch-calculator/","applicationCategory":"BusinessApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Calculate roof pitch, angle, rafter length, roof area and squares from rise and run."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do you calculate roof pitch?","acceptedAnswer":{"@type":"Answer","text":"Roof pitch is rise over run, expressed as inches of rise per 12 inches of run. Measure vertical rise over a 12-inch horizontal run: if the roof rises 6 inches, it is a 6/12 pitch. Angle = arctan(rise/run)."}},{"@type":"Question","name":"What is a common roof pitch?","acceptedAnswer":{"@type":"Answer","text":"Most homes fall between 4/12 and 9/12. Below 3/12 is low-slope; 12/12 is a 45-degree roof."}},{"@type":"Question","name":"How many squares is my roof?","acceptedAnswer":{"@type":"Answer","text":"One roofing square is 100 sq ft of roof surface. Multiply the building footprint by the pitch factor sqrt(1+(rise/run)^2), then divide by 100. Add 10-15% for waste, hips and valleys."}}]}</script>
+<style>.calc{background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:20px;margin:24px 0}.calc label{display:block;margin:12px 0 4px;font-weight:600}.calc input{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px}.out{font-size:1.05rem;line-height:1.9;margin-top:16px}.out b{color:#4f46e5}</style>
+</head><body><main style="max-width:820px;margin:0 auto;padding:24px">
+<p><a href="/">SaaS Review Hub</a> › Tools › Roof Pitch Calculator</p>
+<h1>Roof Pitch Calculator</h1>
+<p>Enter your roof's <strong>rise</strong> and <strong>run</strong> to get pitch, angle, rafter length, and — if you add building size — roof area and squares for shingle estimating. Free, no signup.</p>
+
+<div class="calc">
+<label>Rise (inches, vertical)</label><input id="rise" type="number" value="6" min="0" step="0.25">
+<label>Run (inches, horizontal — usually 12)</label><input id="run" type="number" value="12" min="0.1" step="0.25">
+<label>Building width (feet, optional — for rafter &amp; squares)</label><input id="width" type="number" value="30" min="0" step="0.5">
+<label>Building length (feet, optional)</label><input id="length" type="number" value="40" min="0" step="0.5">
+<div class="out" id="out"></div>
+</div>
+
+<h2>How roof pitch is measured</h2>
+<p>Pitch is <strong>rise over run</strong>, written as x/12: how many inches the roof rises for every 12 inches it runs horizontally. Hold a level 12 inches out from the roof surface and measure straight down to the shingles — that measurement is your rise. A 6-inch measurement is a 6/12 pitch, about 26.6 degrees.</p>
+<ul>
+<li><strong>Low slope:</strong> under 3/12 — needs membrane or modified bitumen, not standard shingles.</li>
+<li><strong>Common:</strong> 4/12 to 9/12 covers most homes.</li>
+<li><strong>Steep:</strong> 10/12 and up — walkability and labor cost climb fast; 12/12 is 45°.</li>
+</ul>
+<h2>Rafter length and squares</h2>
+<p>Rafter length (per side, before overhang) is the hypotenuse: √((width/2)² + ridge height²), where ridge height = (width/2) × rise/run. Roof area = footprint × pitch factor √(1+(rise/run)²). Divide by 100 for <strong>squares</strong>, then add 10–15% waste for cuts, hips, and valleys before ordering shingles.</p>
+
+<h2>Roofers: never miss the estimate call</h2>
+<p>Homeowners measuring their roof are about to call somebody. If that call hits voicemail while you're on a job, the job usually goes to the next roofer. <a href="https://textbackmissedcalls.com/">Answer24Seven</a> answers and texts back missed calls for roofers and home-service companies — AI Receptionist $299/mo, 14 days free, or text-back-only $199/mo. Hear it live: call the demo at <a href="tel:+19378398225">(937) 839-8225</a>. More free tools: <a href="https://textbackmissedcalls.com/roofing-tools/">roofing tools</a> and our <a href="/best-ai-receptionist-for-roofers/">AI receptionist for roofers guide</a>.</p>
+<p>Also in the toolbox: <a href="/tools/cold-email-infrastructure-calculator/">Cold Email Infrastructure Calculator</a> · <a href="/cold-email-software-total-cost/">Cold Email Total Cost Calculator</a></p>
+
+<h2>FAQ</h2>
+<h3>How do you calculate roof pitch?</h3><p>Rise ÷ run × 12 gives the x in x/12. Angle = arctan(rise/run).</p>
+<h3>What pitch do I need for shingles?</h3><p>Most asphalt shingles require at least 2/12 with special underlayment, and standard installation at 4/12 or steeper. Check your shingle manufacturer's spec.</p>
+<h3>Does pitch change how many shingles I need?</h3><p>Yes — steeper pitch means more surface. A 12/12 roof has about 41% more area than its footprint; a 6/12 about 12% more.</p>
+</main>
+<script>
+function calc(){var r=+document.getElementById('rise').value||0,run=+document.getElementById('run').value||12,w=+document.getElementById('width').value||0,l=+document.getElementById('length').value||0;
+var ratio=r/run,pitch=ratio*12,angle=Math.atan(ratio)*180/Math.PI,factor=Math.sqrt(1+ratio*ratio);
+var h='Pitch: <b>'+pitch.toFixed(2)+'/12</b> &nbsp; Angle: <b>'+angle.toFixed(1)+'°</b> &nbsp; Pitch factor: <b>'+factor.toFixed(3)+'</b>';
+if(w>0){var ridge=(w/2)*ratio,rafter=Math.sqrt((w/2)*(w/2)+ridge*ridge);
+h+='<br>Ridge height above wall plate: <b>'+ridge.toFixed(2)+' ft</b> &nbsp; Rafter length per side (no overhang): <b>'+rafter.toFixed(2)+' ft</b>';}
+if(w>0&&l>0){var area=w*l*factor,sq=area/100;
+h+='<br>Roof area: <b>'+Math.round(area)+' sq ft</b> = <b>'+sq.toFixed(1)+' squares</b> (order ~'+(sq*1.12).toFixed(1)+' with 12% waste)';}
+document.getElementById('out').innerHTML=h;}
+['rise','run','width','length'].forEach(function(id){document.getElementById(id).addEventListener('input',calc)});calc();
+</script></body></html>
