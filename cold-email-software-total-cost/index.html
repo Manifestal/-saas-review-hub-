@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Cold Email Software Total Cost Calculator (2026)</title><meta name="description" content="Estimate your real monthly cold email cost: leads, mailboxes, domains, and current tools. Compare Smartlead (with SmartProspect) vs Prospi with open assumptions."><meta name="robots" content="index,follow"><meta name="theme-color" content="#4f46e5"><link rel="canonical" href="https://saas-review-hub.vercel.app/cold-email-software-total-cost/"><link rel="stylesheet" href="/assets/hub.css"><meta property="og:type" content="article"><meta property="og:title" content="Prospi vs Smartlead (2026): Pricing, Features &amp; Best Fit"><meta property="og:description" content="Estimate your real monthly cold email cost: leads, mailboxes, domains, and current tools. Compare Smartlead (with SmartProspect) vs Prospi with open assumptions."><meta property="og:url" content="https://saas-review-hub.vercel.app/cold-email-software-total-cost/"><meta name="twitter:card" content="summary"></head>
+<body><header><div class="container"><div class="topbar"><a class="brand" href="/"><span class="brandmark" aria-hidden="true">SR</span><span>SaaS Review Hub<small>BUY BETTER. BUILD SMARTER.</small></span></a><nav class="nav" aria-label="Main navigation"><a href="/">Review</a><a href="/prospi-pricing/">Pricing</a><a href="/best-cold-email-software/">Comparisons</a><a href="/how-to-use-prospi/">How-to guide</a></nav><a class="button " href="https://prospi.ai?via=Greg" target="_blank" rel="sponsored noopener noreferrer">Start for Free <span aria-hidden="true">↗</span></a></div></div></header>
+<div class="container"><section class="hero"><p class="breadcrumbs"><a href="/">SaaS Review Hub</a> / Total cost calculator</p><p class="eyebrow">Free tool</p><h1>Cold Email Software Total Cost Calculator</h1><p class="lede">The sticker price is not the bill. Enter your lead needs, mailbox count, and what you already pay for — see Smartlead (with SmartProspect) vs Prospi with every assumption shown.</p><div class="meta"><span>SaaS Review Hub Editorial</span><span class="dot">•</span><span>Updated <time datetime="2026-12-17">December 17, 2026</time></span></div></section>
+<p class="disclosure"><strong>Affiliate disclosure:</strong> We may earn a commission if you sign up through our Prospi, Smartlead, or Snov.io links, at no extra cost to you. This calculator does not claim either platform always costs less — it shows the math for your inputs.</p>
+<main class="content-grid" id="content"><article>
+<h2>Your inputs</h2>
+<p><label>New verified leads needed per month<br><input id="leads" type="number" value="2000" min="0" step="100"></label></p>
+<p><label>Sends per lead (sequence length)<br><input id="seq" type="number" value="3" min="1" step="1"></label></p>
+<p><label>Mailboxes you will run<br><input id="boxes" type="number" value="10" min="0" step="1"></label></p>
+<p><label>Your mailbox cost each, $/mo (Smartlead stack)<br><input id="boxcost" type="number" value="4.50" min="0" step="0.50"></label></p>
+<p><label>Domains, $/mo total (amortized)<br><input id="domains" type="number" value="6" min="0" step="1"></label></p>
+<p><label>Other current tools you would keep, $/mo<br><input id="other" type="number" value="0" min="0" step="5"></label></p>
+<p><label><input id="haveleads" type="checkbox"> I already have my leads (no lead data needed)</label></p>
+<div class="callout"><h2>Estimated monthly total</h2><p id="out">Calculating…</p></div>
+<h2>Assumptions, openly</h2>
+<ul>
+<li>Smartlead monthly billing checked December 17, 2026: Base $39 (2,000 contacts / 6,000 sends), Pro $94 (30,000 / 90,000), Unlimited Smart $174 (unlimited / 150,000), Prime $379 (unlimited / 500,000). SmartProspect lead data +$59/mo on Base (2,000 verified/mo) and Pro (30,000/mo), included on Unlimited Smart (50,000) and Prime (170,000). The calculator picks the cheapest Smartlead plan that covers your leads and sends.</li>
+<li>Prospi $197/mo including 2,000 double-verified contacts; in-app mailboxes $3.50/account. Leads above 2,000/mo are estimated at $0.10 per extra verified contact — confirm current credit tiers, volume discounts may lower this.</li>
+<li>Mailbox/domain costs are your inputs, not vendor quotes. Warmup time, deliverability, reply rates, and your time are not priced — they often matter more than $20/mo.</li>
+<li>Neither platform always costs less: small volume with your own list favors Smartlead Base; needing leads plus simplicity can favor Prospi; high lead volume usually favors Smartlead's flat SmartProspect allowance.</li>
+</ul>
+<h2>Smartlead alternative with leads?</h2>
+<p>If the missing piece is lead data rather than sending, compare three routes: Smartlead + SmartProspect, Prospi's included contacts, or a separate finder such as <a href="https://snov.io?fp_ref=greg-8d1516" target="_blank" rel="sponsored noopener noreferrer">Snov.io</a> feeding your sender. See <a href="/prospi-vs-smartlead/">Prospi vs Smartlead</a> and <a href="/smartlead-pricing/">Smartlead pricing</a> for plan detail.</p>
+<p><a class="button " href="https://prospi.ai?via=Greg" target="_blank" rel="sponsored noopener noreferrer">Try Prospi ↗</a> <a class="button " href="https://smartlead.ai/?via=greg-smith" target="_blank" rel="sponsored noopener noreferrer">Try Smartlead ↗</a></p>
+<script>
+function money(n){return '$'+n.toFixed(2).replace(/\.00$/,'')}
+function calc(){
+ var leads=+document.getElementById('leads').value||0, seq=+document.getElementById('seq').value||1,
+ boxes=+document.getElementById('boxes').value||0, boxcost=+document.getElementById('boxcost').value||0,
+ domains=+document.getElementById('domains').value||0, other=+document.getElementById('other').value||0,
+ have=document.getElementById('haveleads').checked, sends=leads*seq;
+ var plans=[{n:'Base',p:39,c:2000,s:6000,v:2000,addon:59},{n:'Pro',p:94,c:30000,s:90000,v:30000,addon:59},
+ {n:'Unlimited Smart',p:174,c:1e9,s:150000,v:50000,addon:0},{n:'Unlimited Prime',p:379,c:1e9,s:500000,v:170000,addon:0}];
+ var sl=null;
+ for(var i=0;i<plans.length;i++){var pl=plans[i];
+   if(pl.c>=leads&&pl.s>=sends&&(have||pl.v>=leads)){sl={plan:pl,total:pl.p+(have?0:pl.addon)+boxes*boxcost+domains+other};break;}}
+ var prospi=197+Math.max(0,leads-(have?leads:2000))*0.10+boxes*3.50+domains+other;
+ var txt='';
+ txt+= sl? ('<strong>Smartlead '+sl.plan.n+'</strong>'+(have?' (own leads)':' + SmartProspect')+': <strong>'+money(sl.total)+'/mo</strong> for '+leads.toLocaleString()+' leads and '+sends.toLocaleString()+' sends.<br>')
+        : '<strong>Smartlead:</strong> above published plan limits — custom quote needed.<br>';
+ txt+='<strong>Prospi:</strong> <strong>'+money(prospi)+'/mo</strong> estimated ('+(have?'included contacts unused':'2,000 contacts included, extras at $0.10')+', mailboxes $3.50 each).<br>';
+ if(sl) txt+= sl.total<prospi? 'On these inputs Smartlead is cheaper by '+money(prospi-sl.total)+'/mo.' : 'On these inputs Prospi is cheaper by '+money(sl.total-prospi)+'/mo.';
+ document.getElementById('out').innerHTML=txt;
+}
+['leads','seq','boxes','boxcost','domains','other','haveleads'].forEach(function(id){document.getElementById(id).addEventListener('input',calc)});
+calc();
+</script>
+</article></main></div>
+<section style="max-width:760px;margin:32px auto;padding:24px;border:1px solid #ddd;border-radius:12px;text-align:center"><h2>Not ready to buy?</h2><p>Get the free email marketing guide + AI Money Hacks — practical AI money plays, no hype.</p><p><a href="/free-email-marketing-guide/">Get the free guide</a> · <a href="/prospi-vs-smartlead/">Prospi vs Smartlead</a> · <a href="/prospi-pricing/">Prospi pricing</a></p></section><footer class="site-footer"><div class="container"><div class="footer-top"><div class="footer-copy"><a class="brand" href="/">SaaS Review Hub</a><p>B2B software reviews, transparent pricing context, and practical outbound guides.</p><p>Affiliate links included. Product terms can change; verify the current offer before paying.</p></div><nav class="footer-links" aria-label="All published hub pages"><a href="/">Prospi review</a><a href="/prospi-pricing/">Prospi Pricing</a><a href="/prospi-vs-lemlist/">Prospi vs Lemlist</a><a href="/prospi-vs-instantly/">Prospi vs Instantly</a><a href="/prospi-vs-apollo/">Prospi vs Apollo</a><a href="/best-cold-email-software/">Best cold email software 2026</a><a href="/how-to-use-prospi/">How to use Prospi</a><a href="/category/ai-sales-tools/">AI sales tools</a><a href="/category/cold-email-tools/">Cold email tools</a><a href="/category/lead-generation-tools/">Lead generation tools</a><a href="/tools/cold-email-subject-line-tester/">Free subject line tester</a></nav></div><div class="footer-bottom"><span>© 2026 SaaS Review Hub. All rights reserved.</span><span><a href="/sitemap.xml">XML sitemap</a> · <a href="/robots.txt">Crawler information</a></span></div></div></footer><script defer src="/_vercel/insights/script.js"></script></body></html>
