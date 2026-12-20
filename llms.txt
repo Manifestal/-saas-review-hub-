@@ -1,0 +1,17 @@
+# SaaS Review Hub
+
+> B2B software reviews, pricing comparisons and free calculators. Affiliate links are disclosed on pages; verify current vendor terms before buying.
+
+## Key pages
+- https://saas-review-hub.vercel.app/
+- https://saas-review-hub.vercel.app/reviews/prospi-ai-review/
+- https://saas-review-hub.vercel.app/prospi-pricing/
+- https://saas-review-hub.vercel.app/prospi-vs-smartlead/
+- https://saas-review-hub.vercel.app/smartlead-vs-prospi-pricing/
+- https://saas-review-hub.vercel.app/instantly-vs-smartlead/
+- https://saas-review-hub.vercel.app/best-cold-email-software/
+- https://saas-review-hub.vercel.app/best-ai-sdr-tools/
+- https://saas-review-hub.vercel.app/cold-email-software-total-cost/
+- https://saas-review-hub.vercel.app/tools/cold-email-infrastructure-calculator/
+
+Sitemap: https://saas-review-hub.vercel.app/sitemap.xml
