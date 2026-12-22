@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Missed Call Cost Calculator for Contractors — Free ROI Tool</title>
+<meta name="description" content="Free missed call cost calculator for contractors, HVAC, roofers and plumbers: see monthly and yearly revenue lost to missed calls and the payback on answering every call.">
+<link rel="canonical" href="https://saas-review-hub.vercel.app/tools/missed-call-cost-calculator/"><link rel="stylesheet" href="/assets/hub.css">
+<meta property="og:title" content="Missed Call Cost Calculator for Contractors"><meta property="og:description" content="How much are missed calls costing your contracting business? Run your numbers free."><meta property="og:url" content="https://saas-review-hub.vercel.app/tools/missed-call-cost-calculator/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Missed Call Cost Calculator for Contractors","url":"https://saas-review-hub.vercel.app/tools/missed-call-cost-calculator/","applicationCategory":"BusinessApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much does a missed call cost a contractor?","acceptedAnswer":{"@type":"Answer","text":"Missed calls per month x share who never call back x your close rate x average job value. Example: 20 missed calls, 50% lost, 30% close rate, $1,200 job = $3,600/month in lost revenue."}},{"@type":"Question","name":"What is contractor lead ROI on answering calls?","acceptedAnswer":{"@type":"Answer","text":"Compare recovered revenue against the cost of answering. If answering recovers even one average job a month, it usually pays for a $299/mo AI receptionist several times over — run your own numbers above."}},{"@type":"Question","name":"How fast does an HVAC answering service pay back?","acceptedAnswer":{"@type":"Answer","text":"Payback = monthly cost divided by recovered revenue per month. At $299/mo recovering $1,800/mo of lost jobs, payback is about 5 days of each month."}}]}</script>
+<style>.calc{background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:20px;margin:24px 0}.calc label{display:block;margin:12px 0 4px;font-weight:600}.calc input{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;box-sizing:border-box}.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}@media(max-width:640px){.grid{grid-template-columns:1fr}}.out{background:#052e16;color:#fff;border-radius:12px;padding:20px;margin:16px 0}.out b{font-size:1.6em}.cta{display:inline-block;background:#16a34a;color:#fff;padding:14px 22px;border-radius:10px;font-weight:700;text-decoration:none;margin:8px 8px 8px 0}</style></head>
+<body><main style="max-width:820px;margin:0 auto;padding:24px">
+<p><a href="/">SaaS Review Hub</a> · Free contractor tools</p>
+<h1>Missed Call Cost Calculator for Contractors</h1>
+<p>Every missed call is a homeowner calling the next roofer, HVAC company, or plumber. This free <strong>contractor lead ROI calculator</strong> shows what missed calls cost you per month and per year — and how fast answering every call pays back. No signup.</p>
+<div class="calc"><div class="grid">
+<div><label>Missed calls per week</label><input id="missed" type="number" value="5" min="0"></div>
+<div><label>Average job value ($)</label><input id="job" type="number" value="1200" min="0"></div>
+<div><label>Close rate on answered calls (%)</label><input id="close" type="number" value="30" min="0" max="100"></div>
+<div><label>Callers who never call back (%)</label><input id="lost" type="number" value="50" min="0" max="100"></div>
+<div><label>Share of lost jobs you'd recover by answering (%)</label><input id="recover" type="number" value="50" min="0" max="100"></div>
+<div><label>Cost to answer every call ($/mo)</label><input id="cost" type="number" value="299" min="0"></div>
+</div></div>
+<div class="out" id="out"></div>
+<h2>Stop losing those jobs</h2>
+<p><strong>Answer24Seven</strong> answers missed calls with an AI receptionist (it says it's an AI) and texts back in seconds — <strong>$299/mo, 14 days free</strong> with card on file, first charge day 15. Text-back-only is $199/mo. Hear it yourself:</p>
+<p><a class="cta" href="tel:+19378398225">Call the demo: (937) 839-8225</a><a class="cta" href="https://textbackmissedcalls.com/ai-receptionist-pricing/">See pricing — 14 days free</a></p>
+<h2>How the math works</h2>
+<p>Lost revenue/month = missed calls/week × 4.33 × % who never call back × close rate × average job value. Recovered revenue applies your recovery share. Payback compares that against your monthly answering cost. These are your inputs, not promises — change them until they match your real call log.</p>
+<h2>HVAC lead payback example</h2>
+<p>An HVAC company missing 5 calls a week on $1,200 average tickets, closing 30%, losing half the callers for good, is leaking about $3,900/month. Recovering half of that at $299/mo is roughly a 6x return — which is why this <strong>HVAC lead payback calculator</strong> defaults to those numbers.</p>
+<p>Related: <a href="/best-ai-receptionist-for-roofers/">Best AI receptionist for roofers</a> · <a href="/tools/roof-pitch-calculator/">Roof pitch calculator</a> · <a href="https://textbackmissedcalls.com/hvac-answering-service/">HVAC answering service</a> · <a href="https://textbackmissedcalls.com/">Answer24Seven</a></p>
+<p><small>Disclosure: Answer24Seven is our own service. Calculator estimates use your inputs; results vary. Search demand for this tool is a modeled estimate, not measured traffic.</small></p>
+</main><script>
+const f=n=>'$'+Math.round(n).toLocaleString();
+function calc(){const m=+missed.value||0,j=+job.value||0,c=(+close.value||0)/100,l=(+lost.value||0)/100,r=(+recover.value||0)/100,costv=+cost.value||0;
+const lostMo=m*4.33*l*c*j, jobs=m*4.33*l*c, rec=lostMo*r, roi=costv?rec/costv:0, payback=rec?costv/rec*30:0;
+out.innerHTML=`You're losing about <b>${f(lostMo)}/month</b> (${f(lostMo*12)}/year, ~${jobs.toFixed(1)} jobs/month).<br>Recovering your share: <b>${f(rec)}/month</b> vs ${f(costv)}/mo cost = <b>${roi.toFixed(1)}x return</b>, payback in ~${payback.toFixed(0)} days each month.`}
+document.querySelectorAll('input').forEach(i=>i.addEventListener('input',calc));calc();
+</script></body></html>
